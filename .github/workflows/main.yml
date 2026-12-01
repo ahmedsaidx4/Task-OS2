@@ -14,6 +14,6 @@ jobs:
             - name: "buildin image"
               run: docker build -t ${{secrets.DOCKER_USER}}/taskos2 .
             - name: "push to dockerhub"
-              run: docker build -t ${{secrets.DOCKER_USER}}/taskos2
+              run: docker push ${{secrets.DOCKER_USER}}/taskos2
 
 
