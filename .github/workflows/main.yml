@@ -12,8 +12,8 @@ jobs:
             - name: "docker login"
               run: docker login --username ${{secrets.DOCKER_USER}} --password ${{secrets.Docker_PASS}}
             - name: "buildin image"
-              run: docker build -t ${{secrets.DOCKER_USER}}/taskOs2 .
+              run: docker build -t ${{secrets.DOCKER_USER}}/taskos2 .
             - name: "push to dockerhub"
-              run: docker build -t ${{secrets.DOCKER_USER}}/taskOs2
+              run: docker build -t ${{secrets.DOCKER_USER}}/taskos2
 
 
